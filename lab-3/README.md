@@ -1,5 +1,5 @@
 
-# Lab 2E – SwiftUI vs UIKit
+# Lab 3 – SwiftUI vs UIKit
 
 ## Objective
 
